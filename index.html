@@ -1,0 +1,529 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CENTURY 21 — франшиза агентства недвижимости с международным брендом</title>
+  <meta name="description" content="Откройте агентство недвижимости под международным брендом CENTURY 21: готовая система, обучение, поддержка УК. Доход от 700 000 ₽ в месяц.">
+
+  <!-- Шрифты подключены через preload (требование брифа). При офлайн-просмотре будет системный фолбэк. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap">
+
+  <!-- Стили вынесены в отдельный файл -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ============ ХЕДЕР ============ -->
+  <header class="topbar">
+    <div class="container topbar__in">
+      <a href="#hero" class="logo"><span class="mark">21</span>CENTURY <b>21</b></a>
+      <nav class="nav" id="nav">
+        <a href="#terms">Условия</a>
+        <a href="#services">Что получаете</a>
+        <a href="#calculator">Расчёт дохода</a>
+        <a href="#models">Форматы</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <a href="#contacts" class="btn btn--primary btn--sm">Получить презентацию</a>
+      <button class="burger" id="burger" aria-label="Меню"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="hero">
+      <div class="container hero__in">
+        <div>
+          <span class="eyebrow">Международный бренд · 78 стран</span>
+          <h1>Готовый бизнес с самым высоким доходом в недвижимости</h1>
+          <p class="hero__sub">Франшиза агентства недвижимости CENTURY 21 — международный бренд, готовая система развития бизнеса, обучение и поддержка управляющей компании.</p>
+          <div class="hero__stats">
+            <div class="hstat"><b>от 600 000₽</b><span>паушальный взнос</span></div>
+            <div class="hstat"><b>от 1,3 млн₽</b><span>инвестиции на старт</span></div>
+            <div class="hstat"><b>8–14 мес.</b><span>срок окупаемости</span></div>
+          </div>
+          <div class="hero__cta">
+            <a href="#fin-model" class="btn btn--primary">Получить финансовую модель</a>
+            <a href="#calculator" class="btn btn--ghost">Рассчитать доход</a>
+          </div>
+        </div>
+        <div class="hero__media">
+          <div class="glow"></div>
+          <div class="floatcard fc1">Доход от 700 000 ₽<small>в месяц с агентства</small></div>
+          <div class="floatcard fc2">85+ агентств<small>в 44 городах России</small></div>
+          <span class="ph">Фото брендированного офиса / команды<br>(предоставляет заказчик)</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ФИНАНСОВЫЕ УСЛОВИЯ ============ -->
+    <section id="terms">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow">Финансовые условия</span>
+          <h2>Конкретные цифры по двум сценариям</h2>
+          <p>Прозрачные условия входа для Москвы и регионов — без скрытых платежей.</p>
+        </div>
+        <div class="grid g2">
+          <article class="card term-card is-msk">
+            <span class="tag">Москва</span>
+            <h3>Столичный формат</h3>
+            <div class="term-row"><span>Паушальный взнос</span><b>от 1 200 000 ₽</b></div>
+            <div class="term-row"><span>Роялти 1–6 / 7–12 / 13+ мес.</span><b>0% / 4% / 6%</b></div>
+            <div class="term-row"><span>Диапазон инвестиций</span><b>от 2,5 до 4 млн ₽</b></div>
+            <div class="term-row"><span>Выход на безубыточность</span><b>от 8 мес.</b></div>
+            <div class="term-row"><span>Срок окупаемости</span><b>10–14 мес.</b></div>
+          </article>
+          <article class="card term-card">
+            <span class="tag">Регион</span>
+            <h3>Региональный формат</h3>
+            <div class="term-row"><span>Паушальный взнос</span><b>от 600 000 ₽</b></div>
+            <div class="term-row"><span>Роялти 1–6 / 7–12 / 13+ мес.</span><b>0% / 4% / 6%</b></div>
+            <div class="term-row"><span>Диапазон инвестиций</span><b>от 1,3 до 2,5 млн ₽</b></div>
+            <div class="term-row"><span>Выход на безубыточность</span><b>от 6 мес.</b></div>
+            <div class="term-row"><span>Срок окупаемости</span><b>8–12 мес.</b></div>
+          </article>
+        </div>
+        <p class="note">* Цифры приведены как пример. Полные условия предоставляются после подписания ДКК.</p>
+      </div>
+    </section>
+
+    <!-- ============ ЧТО ПОЛУЧАЕТЕ ============ -->
+    <section id="services">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow">Система сервисов</span>
+          <h2>Что вы получаете за роялти</h2>
+          <p>Не список обещаний, а работающая инфраструктура для запуска и роста агентства.</p>
+        </div>
+        <div class="grid g3 svc-grid">
+          <article class="card svc">
+            <div class="ic">IT</div>
+            <h3>CRM, LMS, ERP</h3>
+            <p>Единая система управления продажами, обучением и операционными процессами.</p>
+            <span class="fact">Внедрение под ключ</span>
+          </article>
+          <article class="card svc">
+            <div class="ic">★</div>
+            <h3>Международные стандарты обучения</h3>
+            <p>Стартовое обучение партнёра и команды + регулярные программы развития.</p>
+            <span class="fact">Старт за 30 дней</span>
+          </article>
+          <article class="card svc">
+            <div class="ic">§</div>
+            <h3>Юридическая поддержка</h3>
+            <p>Документы, консультации и сопровождение сделок, снижение операционных рисков.</p>
+            <span class="fact">Шаблоны и сопровождение</span>
+          </article>
+          <article class="card svc">
+            <div class="ic">HR</div>
+            <h3>Найм и адаптация</h3>
+            <p>Подбор, адаптация и развитие риелторов — бренд облегчает найм сильной команды.</p>
+            <span class="fact">Готовая воронка найма</span>
+          </article>
+          <article class="card svc">
+            <div class="ic">M</div>
+            <h3>Маркетинг</h3>
+            <p>Фирменные материалы, бренд-коммуникации и инструменты лидогенерации.</p>
+            <span class="fact">Готовые рекламные кампании</span>
+          </article>
+          <article class="card svc">
+            <div class="ic">78</div>
+            <h3>Международная сеть</h3>
+            <p>Работа под брендом, представленным в 78 странах мира.</p>
+            <span class="fact">85+ агентств в РФ</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ПОДДЕРЖКА 360 ============ -->
+    <section id="support">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow">Поддержка на 360°</span>
+          <h2>Мы рядом на каждом этапе</h2>
+        </div>
+        <div class="grid g3">
+          <article class="phase">
+            <span class="num">01 — ДО ЗАПУСКА</span>
+            <h3>Подготовка</h3>
+            <p>Выбор модели, план запуска, обучение, подбор офиса и сборка команды.</p>
+          </article>
+          <article class="phase">
+            <span class="num">02 — ЗАПУСК</span>
+            <h3>Настройка</h3>
+            <p>Настройка процессов, подключение инструментов, первые маркетинговые активности.</p>
+          </article>
+          <article class="phase">
+            <span class="num">03 — ПОСЛЕ ОТКРЫТИЯ</span>
+            <h3>Рост</h3>
+            <p>Контроль KPI, развитие продаж, сервисы УК и сообщество партнёров.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ КАЛЬКУЛЯТОР (демо-вёрстка) ============ -->
+    <section id="calculator">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow">Калькулятор P&L</span>
+          <h2>Как заработать от 700 000 ₽ в месяц?</h2>
+          <p>Выберите параметры — экономика агентства пересчитается автоматически.</p>
+        </div>
+        <div class="calc">
+          <div class="calc__panel">
+            <div class="field">
+              <label>Модель франшизы</label>
+              <select id="c-model">
+                <option>Family+ (с нуля)</option>
+                <option>Эксперт-брокер</option>
+              </select>
+            </div>
+            <div class="field">
+              <label>Город / численность населения</label>
+              <select id="c-city">
+                <option>Москва</option>
+                <option selected>Город-миллионник</option>
+                <option>Региональный центр</option>
+              </select>
+            </div>
+            <div class="field">
+              <label>Население города: <b id="c-pop-label">1 000 000</b> чел.</label>
+              <input type="range" id="c-pop" min="50000" max="2000000" step="50000" value="1000000">
+              <div class="rangeval"><span>50 тыс.</span><span>2 млн</span></div>
+            </div>
+            <p class="note">Расчёт демонстрационный. Финальные значения берутся из финансовой модели заказчика (Excel → JSON).</p>
+          </div>
+
+          <div class="calc__out">
+            <span class="badge">★ Средний чек выше рынка</span>
+            <div class="res-grid">
+              <div class="res"><span>CAPEX на открытие</span><b id="r-capex">—</b></div>
+              <div class="res"><span>Выручка, год 1</span><b id="r-rev1">—</b></div>
+              <div class="res"><span>Выручка, год 2</span><b id="r-rev2">—</b></div>
+              <div class="res"><span>Кол-во риелторов</span><b id="r-agents">—</b></div>
+              <div class="res"><span>Точка безубыточности</span><b id="r-bep">—</b></div>
+              <div class="res is-accent"><span>Прогноз дохода</span><b id="r-income">—</b></div>
+            </div>
+          </div>
+          <div class="leadbox">
+            <h3>Получить детальный бизнес-план на email</h3>
+            <div class="lead-fields">
+              <input type="text" placeholder="Имя">
+              <input type="email" placeholder="Email">
+              <input type="text" placeholder="Телефон">
+            </div>
+            <button class="btn btn--primary btn--block">Получить бизнес-план</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ОТКРЫТЬ ЗА 30 ДНЕЙ ============ -->
+    <section id="launch">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow">Запуск</span>
+          <h2>Откройте агентство за 30 дней</h2>
+          <p>Все шаги проходим вместе — справится даже партнёр без опыта.</p>
+        </div>
+        <div class="steps">
+          <article class="step"><div class="n">1</div><h3>Обучение</h3><p>Разбираем систему запуска и финансовую модель.</p><span class="dur">2 дня</span><div class="result">Партнёр понимает бизнес</div></article>
+          <article class="step"><div class="n">2</div><h3>Подбор офиса</h3><p>Утверждаем офис под стандарты бренда.</p><span class="dur">5–7 дней</span><div class="result">Офис готов к ремонту</div></article>
+          <article class="step"><div class="n">3</div><h3>Найм команды</h3><p>Подбираем стартовую команду риелторов.</p><span class="dur">7–10 дней</span><div class="result">Команда собрана</div></article>
+          <article class="step"><div class="n">4</div><h3>Набор базы</h3><p>Формируем базу объектов и клиентов.</p><span class="dur">5–7 дней</span><div class="result">База сформирована</div></article>
+          <article class="step"><div class="n">5</div><h3>Выход на план</h3><p>Первые сделки и контроль KPI.</p><span class="dur">от 30 дней</span><div class="result">Первые сделки</div></article>
+        </div>
+        <div style="margin-top:28px"><a href="#contacts" class="btn btn--dark">Получить план запуска</a></div>
+      </div>
+    </section>
+
+    <!-- ============ ОФИСЫ ============ -->
+    <section id="offices">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow">Атмосфера бренда</span>
+          <h2>Как выглядят офисы CENTURY 21</h2>
+        </div>
+        <div class="offices">
+          <div class="ph-img big">Фото брендированного офиса</div>
+          <div class="ph-img">Рабочая зона</div>
+          <div class="ph-img">Команда</div>
+          <div class="ph-img video">Видео: один день из жизни агентства</div>
+          <div class="ph-img">Переговорная</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ОТЗЫВЫ ============ -->
+    <section id="reviews">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow">Отзывы партнёров</span>
+          <h2>Это реально работает</h2>
+          <p>Истории действующих франчайзи CENTURY 21.</p>
+        </div>
+        <div class="reviews">
+          <article class="review">
+            <div class="review__top"><div class="avatar">АП</div><div><h3>Имя Фамилия</h3><small>Казань · Family+</small></div></div>
+            <div class="stars">★★★★★</div>
+            <div class="kpi">+38% к доходу</div>
+            <p>Короткая история партнёра на 3–5 предложений: как открыл агентство и каких результатов достиг с брендом.</p>
+          </article>
+          <article class="review">
+            <div class="review__top"><div class="avatar">ИС</div><div><h3>Имя Фамилия</h3><small>Екатеринбург · Эксперт-брокер</small></div></div>
+            <div class="stars">★★★★★</div>
+            <div class="kpi">окупился за 9 мес.</div>
+            <p>Короткая история партнёра на 3–5 предложений: как открыл агентство и каких результатов достиг с брендом.</p>
+          </article>
+          <article class="review">
+            <div class="review__top"><div class="avatar">МК</div><div><h3>Имя Фамилия</h3><small>Краснодар · Family+</small></div></div>
+            <div class="stars">★★★★★</div>
+            <div class="kpi">12 сделок/мес</div>
+            <p>Короткая история партнёра на 3–5 предложений: как открыл агентство и каких результатов достиг с брендом.</p>
+          </article>
+          <article class="review">
+            <div class="review__top"><div class="avatar">ДВ</div><div><h3>Имя Фамилия</h3><small>Новосибирск · Эксперт-брокер</small></div></div>
+            <div class="stars">★★★★★</div>
+            <div class="kpi">команда 18 чел.</div>
+            <p>Короткая история партнёра на 3–5 предложений: как открыл агентство и каких результатов достиг с брендом.</p>
+          </article>
+        </div>
+        <div style="margin-top:24px;display:flex;gap:12px;flex-wrap:wrap">
+          <a href="#contacts" class="btn btn--primary">Поговорить с партнёром</a>
+          <a href="#" class="btn btn--ghost-dark">Все истории партнёров</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ КАРТА СЕТИ ============ -->
+    <section id="network">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow">География</span>
+          <h2>85+ агентств в 44 городах</h2>
+        </div>
+        <div class="map-box">Интерактивная карта России с точками агентств<br>(подключается на следующем этапе)</div>
+        <div class="map-stats">
+          <div class="card"><b>85+</b><span>агентств</span></div>
+          <div class="card"><b>44</b><span>города</span></div>
+          <div class="card"><b>60</b><span>франчайзи</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ МОДЕЛИ ВХОДА ============ -->
+    <section id="models">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow">Форматы сотрудничества</span>
+          <h2>Выберите подходящую модель</h2>
+        </div>
+        <div class="grid g2">
+          <article class="card model is-top">
+            <span class="pop">Популярный выбор</span>
+            <h3>Family+</h3>
+            <div class="mrow"><span>Для кого</span><b>предприниматель с нуля или действующий бизнес</b></div>
+            <div class="mrow"><span>Инвестиции</span><b>от 1,3 млн ₽</b></div>
+            <div class="mrow"><span>Прогноз дохода</span><b>от 700 000 ₽/мес</b></div>
+            <div class="mrow"><span>Срок запуска</span><b>от 30 дней</b></div>
+            <a href="#quiz" class="btn btn--primary btn--block">Подобрать модель</a>
+          </article>
+          <article class="card model">
+            <h3>Эксперт-брокер</h3>
+            <div class="mrow"><span>Для кого</span><b>действующий риелтор, РОП или агентство</b></div>
+            <div class="mrow"><span>Инвестиции</span><b>от 800 000 ₽</b></div>
+            <div class="mrow"><span>Прогноз дохода</span><b>от 500 000 ₽/мес</b></div>
+            <div class="mrow"><span>Срок запуска</span><b>от 21 дня</b></div>
+            <a href="#quiz" class="btn btn--ghost-dark btn--block">Подобрать модель</a>
+          </article>
+        </div>
+        <div class="quiz" id="quiz">
+          <h3>Подобрать модель под мой бюджет</h3>
+          <p>Ответьте на 4 вопроса — пришлём персональный расчёт и рекомендации по формату открытия.</p>
+          <a href="#contacts" class="btn btn--primary">Пройти опрос</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ РЕЙТИНГИ И ПАРТНЁРЫ ============ -->
+    <section id="ratings">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow">Доверие</span>
+          <h2>Международный бренд и партнёры</h2>
+          <p>Актуальные рейтинги 2024–2025 и банки-партнёры.</p>
+        </div>
+        <div class="logos">
+          <div class="logo-ph">Рейтинг 2024</div>
+          <div class="logo-ph">Рейтинг 2025</div>
+          <div class="logo-ph">Сбер</div>
+          <div class="logo-ph">ВТБ</div>
+          <div class="logo-ph">Альфа</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ СРАВНЕНИЕ ============ -->
+    <section id="compare">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow">Сравнение</span>
+          <h2>Самостоятельно или с CENTURY 21</h2>
+        </div>
+        <div class="compare">
+          <div class="compare__col">
+            <h3>Самостоятельно</h3>
+            <div class="crow"><span class="i no">✕</span> Нет бренда</div>
+            <div class="crow"><span class="i no">✕</span> Нет обучения</div>
+            <div class="crow"><span class="i no">✕</span> Нет сообщества</div>
+            <div class="crow"><span class="i no">✕</span> Ошибки за свой счёт</div>
+          </div>
+          <div class="compare__col c21">
+            <h3>С CENTURY 21</h3>
+            <div class="crow"><span class="i yes">✓</span> Международный бренд</div>
+            <div class="crow"><span class="i yes">✓</span> Готовая система обучения</div>
+            <div class="crow"><span class="i yes">✓</span> Сообщество 85+ агентств</div>
+            <div class="crow"><span class="i yes">✓</span> Поддержка управляющей компании</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section id="faq">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow">Вопросы</span>
+          <h2>Частые вопросы</h2>
+        </div>
+        <div class="faq">
+          <details open><summary>Сколько нужно вложить?</summary><p>Инвестиции зависят от города и модели: от 1,3 млн ₽ в регионе. Точную сумму покажет калькулятор и финансовая модель.</p></details>
+          <details><summary>Когда агентство окупится?</summary><p>Ориентировочный срок окупаемости — 8–14 месяцев в зависимости от формата и города.</p></details>
+          <details><summary>Что входит в роялти?</summary><p>IT-система, обучение, юридическая и HR-поддержка, маркетинг и доступ к международной сети.</p></details>
+          <details><summary>Можно ли открыть без опыта?</summary><p>Да. Модель Family+ создана для старта с нуля — обучение и поддержка на каждом этапе.</p></details>
+          <details><summary>Чем вы лучше конкурентов?</summary><p>Международный бренд (78 стран), готовая система и поддержка УК вместо «обучения за свой счёт».</p></details>
+          <details><summary>Как проходит отбор партнёра?</summary><p>Заявка → созвон с экспертом → подбор модели → подписание ДКК → запуск.</p></details>
+        </div>
+        <div style="margin-top:24px"><a href="#contacts" class="btn btn--primary">Задать вопрос · международная сеть</a></div>
+      </div>
+    </section>
+
+    <!-- ============ ФИНАЛЬНЫЙ CTA ============ -->
+    <section id="contacts">
+      <div class="container final">
+        <div>
+          <span class="eyebrow">Следующий шаг</span>
+          <h2>Назначить встречу с экспертом</h2>
+          <p>Оставьте заявку, чтобы обсудить город, модель открытия, инвестиции и следующий шаг в отборе партнёров CENTURY 21.</p>
+        </div>
+        <div class="formcard">
+          <h3>Оставить заявку</h3>
+          <div class="field"><input type="text" placeholder="Ваше имя"></div>
+          <div class="field"><input type="text" placeholder="Телефон"></div>
+          <div class="field">
+            <select>
+              <option disabled selected>Город</option>
+              <option>Москва</option><option>Санкт-Петербург</option><option>Другой город</option>
+            </select>
+          </div>
+          <div class="field">
+            <select>
+              <option disabled selected>Какая модель вас интересует?</option>
+              <option>Family+</option><option>Эксперт-брокер</option><option>Пока не определился</option>
+            </select>
+          </div>
+          <button class="btn btn--primary btn--block">Оставить заявку</button>
+          <p class="consent">Нажимая кнопку, вы соглашаетесь на обработку персональных данных</p>
+        </div>
+      </div>
+    </section>
+    <!-- ============ АНКЕТА: ФИНАНСОВАЯ МОДЕЛЬ ============ -->
+    <section id="fin-model">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow">Финансовая модель</span>
+          <h2>Получить финансовую модель агентства</h2>
+          <p>Заполните короткую анкету — пришлём расчёт по вашему городу, презентацию, этапы открытия и приглашение на VIP-встречу.</p>
+        </div>
+        <div class="formcard formcard--wide">
+          <div class="field">
+            <label>Город</label>
+            <input type="text" placeholder="Ваш город">
+          </div>
+          <div class="field">
+            <label>Есть ли опыт в недвижимости?</label>
+            <select>
+              <option disabled selected>Выберите вариант</option>
+              <option>Работаю в недвижимости</option>
+              <option>Есть свой бизнес</option>
+              <option>Работаю по найму</option>
+              <option>Никогда не работал с недвижимостью</option>
+            </select>
+          </div>
+          <div class="field">
+            <label>Есть ли агентство?</label>
+            <select>
+              <option disabled selected>Выберите вариант</option>
+              <option>Да, действующее агентство</option>
+              <option>Нет</option>
+            </select>
+          </div>
+          <div class="field">
+            <label>Планируемые инвестиции</label>
+            <select>
+              <option disabled selected>Выберите диапазон</option>
+              <option>От 1 до 2 млн ₽</option>
+              <option>От 2 до 5 млн ₽</option>
+              <option>Более 5 млн ₽</option>
+            </select>
+          </div>
+          <div class="field">
+            <label>Контакты</label>
+            <input type="text" placeholder="Телефон или email">
+          </div>
+          <button class="btn btn--primary btn--block">Получить материалы</button>
+          <p class="consent">Нажимая кнопку, вы соглашаетесь на обработку персональных данных</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ ПЛАВАЮЩАЯ КНОПКА (кружок → панель) ============ -->
+  <div class="fab" id="fab">
+    <span class="fab__hint">Получить фин. модель</span>
+    <button class="fab__btn" id="fabToggle" aria-label="Получить финансовую модель агентства" aria-expanded="false">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#241c0c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+        <path d="M14 2v6h6"/>
+        <path d="M8 17v-3M12 17v-5M16 17v-2"/>
+      </svg>
+    </button>
+    <div class="fab__panel">
+      <button class="fab__close" id="fabClose" aria-label="Свернуть">&times;</button>
+      <b>Получить финансовую модель агентства</b>
+      <p>Расчёт, презентация и этапы открытия</p>
+      <a href="#fin-model" class="btn btn--primary btn--block btn--sm">Заполнить анкету</a>
+    </div>
+  </div>
+
+  <!-- ============ ФУТЕР ============ -->
+  <footer class="footer">
+    <div class="container footer__in">
+      <a href="#hero" class="logo" style="color:#fff"><span class="mark">21</span>CENTURY <b style="color:var(--gold)">21</b></a>
+      <div>© CENTURY 21 Russia · Франшиза агентства недвижимости</div>
+      <div><a href="#contacts">Оставить заявку</a></div>
+    </div>
+  </footer>
+
+  <!-- Скрипт вынесен в отдельный файл -->
+  <script src="script.js"></script>
+</body>
+</html>
